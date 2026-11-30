@@ -9,6 +9,8 @@
 
 관련 문서: [README](../README.md) · [01-시작하기](01-시작하기.md) · [02-주요-기능](02-주요-기능.md) · [03-API-개발가이드](03-API-개발가이드.md) · [04-연동-가이드](04-연동-가이드.md) · [05-요금과-결제](05-요금과-결제.md) · [06-자주-묻는-질문](06-자주-묻는-질문.md)
 
+![에이픽 API 도입 점검표 (1)](../images/checklist-01.png)
+
 ## 이 문서의 상품 목록
 
 | 상품 | 엔드포인트 | 요금(공개 화면 표기) | 문서 번호 |
@@ -779,6 +781,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 ---
 
 <a id="llm_single"></a>
+
+![에이픽 API 포인트 요금 안내 (1)](../images/pricing-01.png)
 
 ## LLM 단발 호출 가이드
 
@@ -1961,6 +1965,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 ---
 
 <a id="llm_sessions"></a>
+
+![에이픽 회원가입·API 키 발급 안내 (1)](../images/signup-01.png)
 
 ## LLM 대화 세션 관리 API
 
@@ -3433,6 +3439,8 @@ curl --fail-with-body --request GET "https://apick.app/rest/image-generation/job
 ---
 
 <a id="seedancejobs"></a>
+
+![에이픽 API 도입 점검표 (2)](../images/checklist-02.png)
 
 ## Seedance 영상 생성 AI API
 
