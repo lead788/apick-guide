@@ -9,8 +9,6 @@
 
 관련 문서: [README](../README.md) · [01-시작하기](01-시작하기.md) · [02-주요-기능](02-주요-기능.md) · [03-API-개발가이드](03-API-개발가이드.md) · [04-연동-가이드](04-연동-가이드.md) · [05-요금과-결제](05-요금과-결제.md) · [06-자주-묻는-질문](06-자주-묻는-질문.md)
 
-![에이픽 API 도입 점검표 (1)](../images/checklist-01.png)
-
 ## 이 문서의 상품 목록
 
 | 상품 | 엔드포인트 | 요금(공개 화면 표기) | 문서 번호 |
@@ -39,6 +37,8 @@
 <a id="llm"></a>
 
 ## LLM(대규모 언어 모델) 서비스 API
+
+![LLM(대규모 언어 모델) 서비스 API 엔드포인트·요금·요청 파라미터 정리](../images/api/llm.png)
 
 > 공식 페이지: https://apick.app/dev_guide/llm · 분류: AI
 
@@ -296,6 +296,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/models' \
 
 ## LLM 모델 카탈로그·가격·컨텍스트
 
+![LLM 모델 카탈로그·가격·컨텍스트 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_models.png)
+
 > 공식 페이지: https://apick.app/dev_guide/llm_models · 분류: AI
 
 대화 API에서 쓸 수 있는 30개 모델의 ID, 계열·크기, 멀티모달 지원 여부, 추천 용도, 1M 토큰당 입력·출력 단가(포인트), 최대 컨텍스트를 한 번에 조회합니다. 무료이며 인증키 없이도 호출할 수 있습니다.
@@ -515,6 +517,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/models' \
 <a id="llm_chat"></a>
 
 ## LLM 채팅 API 레퍼런스
+
+![LLM 채팅 API 레퍼런스 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_chat.png)
 
 > 공식 페이지: https://apick.app/dev_guide/llm_chat · 분류: AI
 
@@ -782,9 +786,9 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 
 <a id="llm_single"></a>
 
-![에이픽 API 포인트 요금 안내 (1)](../images/pricing-01.png)
-
 ## LLM 단발 호출 가이드
+
+![LLM 단발 호출 가이드 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_single.png)
 
 > 공식 페이지: https://apick.app/dev_guide/llm_single · 분류: AI
 
@@ -1002,6 +1006,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 <a id="llm_multichat"></a>
 
 ## LLM 멀티챗 가이드
+
+![LLM 멀티챗 가이드 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_multichat.png)
 
 > 공식 페이지: https://apick.app/dev_guide/llm_multichat · 분류: AI
 
@@ -1259,6 +1265,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 
 ## LLM 챗봇 구축 가이드
 
+![LLM 챗봇 구축 가이드 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_build_chatbot.png)
+
 > 공식 페이지: https://apick.app/dev_guide/llm_build_chatbot · 분류: AI
 
 역할과 말투가 정해진 챗봇을 만드는 방법입니다. 매 요청에 같은 system 지시문과 대화 기록을 보내고, 응답 속도·길이·비용을 조절합니다.
@@ -1493,6 +1501,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 <a id="llm_build_agent"></a>
 
 ## AI 에이전트(비서) 구축 가이드
+
+![AI 에이전트(비서) 구축 가이드 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_build_agent.png)
 
 > 공식 페이지: https://apick.app/dev_guide/llm_build_agent · 분류: AI
 
@@ -1748,6 +1758,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 
 ## DeepSeek Flash·Pro 대화 API
 
+![DeepSeek Flash·Pro 대화 API 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_deepseek.png)
+
 > 공식 페이지: https://apick.app/dev_guide/llm_deepseek · 분류: AI
 
 DeepSeek Flash·Pro 모델로 대화·추론·코딩·긴 문서 분석을 처리합니다. 대화 API의 model에 deepseek-flash 또는 deepseek-pro를 넣으면 되고, 생각 깊이 조절과 서버 보관 대화 세션을 함께 쓸 수 있습니다.
@@ -1966,9 +1978,9 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/chat' \
 
 <a id="llm_sessions"></a>
 
-![에이픽 회원가입·API 키 발급 안내 (1)](../images/signup-01.png)
-
 ## LLM 대화 세션 관리 API
+
+![LLM 대화 세션 관리 API 엔드포인트·요금·요청 파라미터 정리](../images/api/llm_sessions.png)
 
 > 공식 페이지: https://apick.app/dev_guide/llm_sessions · 분류: AI
 
@@ -2410,6 +2422,8 @@ printf '%s\r\n' '--apick-empty--' | curl --fail-with-body --request POST 'https:
 
 ## 텍스트 요약 AI API
 
+![텍스트 요약 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/text_summary.png)
+
 > 공식 페이지: https://apick.app/dev_guide/text_summary · 분류: AI
 
 최대 100,000자의 글을 보내면 핵심만 간결하게 정리한 한국어 요약문을 돌려줍니다. 모델이나 옵션을 고를 필요 없이 text 하나만 보냅니다.
@@ -2572,6 +2586,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/text_summary' \
 
 ## 텍스트 다듬기 AI API
 
+![텍스트 다듬기 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/text_polish.png)
+
 > 공식 페이지: https://apick.app/dev_guide/text_polish · 분류: AI
 
 최대 100,000자의 글에서 문법·맞춤법·띄어쓰기·어색한 표현·문장 순서를 의미는 그대로 둔 채 자연스럽게 다듬어 돌려줍니다. 설명 없이 다듬은 글만 받습니다.
@@ -2726,6 +2742,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/text_polish' \
 <a id="text_pronunciation"></a>
 
 ## 한글 표기 정규화 AI API
+
+![한글 표기 정규화 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/text_pronunciation.png)
 
 > 공식 페이지: https://apick.app/dev_guide/text_pronunciation · 분류: AI
 
@@ -2903,6 +2921,8 @@ curl --fail-with-body --request POST 'https://apick.app/rest/llm/text_pronunciat
 <a id="ai_image_generation"></a>
 
 ## 에이픽 이미지 AI API
+
+![에이픽 이미지 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/ai_image_generation.png)
 
 > 공식 페이지: https://apick.app/dev_guide/ai_image_generation · 분류: AI•LLM
 
@@ -3440,9 +3460,9 @@ curl --fail-with-body --request GET "https://apick.app/rest/image-generation/job
 
 <a id="seedancejobs"></a>
 
-![에이픽 API 도입 점검표 (2)](../images/checklist-02.png)
-
 ## Seedance 영상 생성 AI API
+
+![Seedance 영상 생성 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/seedancejobs.png)
 
 > 공식 페이지: https://apick.app/dev_guide/seedancejobs · 분류: AI•LLM
 
@@ -3847,6 +3867,8 @@ form-data로 보냅니다. 파일은 같은 요청에 첨부하며, 같은 항�
 
 ## Veo 영상 생성 AI API
 
+![Veo 영상 생성 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/veojobs.png)
+
 > 공식 페이지: https://apick.app/dev_guide/veojobs · 분류: AI•LLM
 
 3.1 standard·fast·lite와 텍스트·이미지·참조 이미지 입력으로 4·6·8초 영상을 만드는 생성 API
@@ -4233,6 +4255,8 @@ form-data로 보냅니다. 파일은 같은 요청에 첨부하며, 같은 항�
 
 ## Gemini Omni 영상 생성 AI API
 
+![Gemini Omni 영상 생성 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/geminijobs.png)
+
 > 공식 페이지: https://apick.app/dev_guide/geminijobs · 분류: AI•LLM
 
 Gemini Omni 영상 생성 AI
@@ -4529,6 +4553,8 @@ form-data로 보냅니다. 파일은 같은 요청에 첨부하며, 같은 항�
 <a id="klingjobs"></a>
 
 ## Kling 영상 생성 AI API
+
+![Kling 영상 생성 AI API 엔드포인트·요금·요청 파라미터 정리](../images/api/klingjobs.png)
 
 > 공식 페이지: https://apick.app/dev_guide/klingjobs · 분류: AI•LLM
 
@@ -4939,6 +4965,8 @@ form-data로 보냅니다. 파일은 같은 요청에 첨부하며, 같은 항�
 <a id="tts"></a>
 
 ## 한국어 AI 내레이션 TTS API
+
+![한국어 AI 내레이션 TTS API 엔드포인트·요금·요청 파라미터 정리](../images/api/tts.png)
 
 > 공식 페이지: https://apick.app/dev_guide/tts · 분류: 기타 공통
 
