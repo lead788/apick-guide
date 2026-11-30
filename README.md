@@ -137,6 +137,18 @@ curl --fail-with-body --request POST 'https://apick.app/rest/biz_detail' \
 - 인증키 예시는 모두 `YOUR_API_KEY` 같은 자리표시자입니다.
 - 이 문서는 법률·세무·투자 자문이 아닙니다. 개인정보 수집 근거, 제3자 제공 동의 같은 사항은 서비스 운영자가 직접 확인해야 합니다.
 
+## 화면으로 보기
+
+![에이픽 가입과 API 키 발급 순서](images/signup-02.png)
+
+![신분증 진위확인 API 요청 항목 정리](images/idcheck-01.png)
+
+![사업자 정보 조회 API 응답 값 정리](images/bizinfo-01.png)
+
+![계좌 실명 확인 API 호출 흐름](images/settlement-01.png)
+
 ## 키워드
 
 에이픽 API, 에이픽 개발가이드, 에이픽 API 사용법, 에이픽 API 키 발급, 에이픽 포인트 요금, 한국 API 플랫폼, REST API 연동 방법, multipart/form-data 요청, 사업자등록번호 조회 API, 휴폐업 조회 API, 신분증 진위확인 API, 계좌 예금주 조회 API, 1원 인증 API, 간편인증 자료 조회 API, 구글 검색 API 한국, 택배 배송조회 API, 등기부등본 API, OCR API, 에이픽 MCP, apick-api Node.js SDK, api.cost 정산, API 종량제 선불 포인트, 스크래핑 대신 조회 API.
+
+#에이픽 #apick #에이픽API #REST API #사업자조회API #신분증진위확인 #간편인증 #MCP #개발가이드
