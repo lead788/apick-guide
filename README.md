@@ -137,6 +137,10 @@ curl --fail-with-body --request POST 'https://apick.app/rest/biz_detail' \
 - 인증키 예시는 모두 `YOUR_API_KEY` 같은 자리표시자입니다.
 - 이 문서는 법률·세무·투자 자문이 아닙니다. 개인정보 수집 근거, 제3자 제공 동의 같은 사항은 서비스 운영자가 직접 확인해야 합니다.
 
+## 활용 글 모음
+
+기능별 사용 순서와 연동 방법을 풀어 쓴 글 296편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
+
 ## 화면으로 보기
 
 ![에이픽 가입과 API 키 발급 순서](images/signup-02.png)
