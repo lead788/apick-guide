@@ -139,7 +139,7 @@ curl --fail-with-body --request POST 'https://apick.app/rest/biz_detail' \
 
 ## 활용 글 모음
 
-기능별 사용 순서와 연동 방법을 풀어 쓴 글 296편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
+기능별 사용 순서와 연동 방법을 풀어 쓴 글 346편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
 
 ## 화면으로 보기
 
